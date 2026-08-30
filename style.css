@@ -1,0 +1,42 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    color: #263238;
+    background: linear-gradient(135deg, #1565c0, #7e57c2);
+}
+
+.login-card {
+    width: 100%;
+    max-width: 420px;
+    padding: 40px 30px;
+    text-align: center;
+    background-color: white;
+    border-radius: 16px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+h1 {
+    margin-bottom: 18px;
+    color: #1565c0;
+    font-size: 30px;
+}
+
+p {
+    line-height: 1.6;
+}
+
+.aviso {
+    margin-top: 14px;
+    color: #666;
+    font-size: 14px;
+}
